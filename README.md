@@ -1,0 +1,1 @@
+"Esse é o meu primeiro chat funcional feito com HTML, CSS e JavaScript puro. Aprendi a manipular o DOM e a resolver problemas de cache do navegador."

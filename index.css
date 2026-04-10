@@ -1,0 +1,155 @@
+/* 1. Isso limpa a bagunça das bordas */
+
+* {
+
+margin: 0;
+padding: 0;
+box-sizing: border-box;
+}
+
+/* 2. Isso pinta a sala de azul escuro e coloca tudo no meio */
+
+body{
+background-color: #2c3e50;
+font-family: Arial, Helvetica, sans-serif;
+display: flex;
+flex-direction: column;
+align-items: center;
+color:white;
+padding: 40px;
+
+}
+
+/* 3. Vamos criar o retângulo branco do chat */
+#mural {
+width: 350px;    /* A largura do nosso quadro */
+height: 400px;    /* A altura dele */
+background-color: white;  /* A altura dele */
+border-radius: 15px;/* Bordas redondas como um celular */
+margin: 20px  0; /* Espaço em cima e embaixo para não ficar colado */
+padding: 15px; /* Espaço para o texto não encostar nas bordas */
+
+overflow-y:auto;/* Se tiver muita mensagem, aparece a barra de rolagem */
+box-shadow: 0px 5px 15px rgba(0,0,0,0,3);/* Uma sombra para ficar bonito */
+
+}
+
+/* 4. Vamos arrumar a caixinha onde a gente escreve */
+#campo-texto{
+
+width: 350px;     /* Mesma largura do mural para ficar alinhado */
+padding: 10px;        /* Espaço interno para a letra não ficar apertada */
+border-radius: 5px;   /* Bordinha levemente arredondada */
+ border: none;         /* Tira aquela borda preta feia */
+margin-bottom: 10px;  /* Espaço entre a caixa e o botão */
+outline: none;        /* Tira a linha azul quando a gente clica */
+
+
+}
+
+/* 5. Vamos deixar o botão com cara de botão de gamer! */
+
+#botao-enviar {
+    width: 350px;         /* Mesma largura para ficar tudo igualzinho */
+    padding: 12px;        /* Deixa o botão mais "gordinho" e fácil de clicar */
+    background-color: #5227ae; /* Um verde bem bonito (cor de "enviar") */
+    color: rgb(255, 255, 255);         /* Letra branca */
+    border: none;         /* Tira a borda de plástico velha */
+    border-radius: 5px;   /* Bordas arredondadas */
+    cursor: pointer;      /* Faz aparecer a "mãozinha" do mouse */
+    font-weight: bold;    /* Deixa a letra gordinha (negrito) */
+}
+
+/* 4. Vamos arrumar a caixinha onde a gente escreve */
+#campo-texto {
+    width: 350px;         /* Mesma largura do mural para ficar alinhado */
+    padding: 10px;        /* Espaço interno para a letra não ficar apertada */
+    border-radius: 5px;   /* Bordinha levemente arredondada */
+    border: none;         /* Tira aquela borda preta feia */
+    margin-bottom: 10px;  /* Espaço entre a caixa e o botão */
+    outline: none;        /* Tira a linha azul quando a gente clica */
+}
+
+
+/* 6. Um efeito especial: quando passar o mouse, o botão brilha! */
+#botao-enviar:hover {
+    background-color: #cc5d2e; /* Um verde mais claro */
+}
+
+/* Essa é a "receita" do brilho neon azul */
+.efeito-neon {
+    border: 2px solid #00d2ff; /* Uma borda azul clara */
+    box-shadow: 0 0 10px #00d2ff,    /* Brilho interno leve */
+                0 0 20px #00d2ff,    /* Brilho médio */
+                0 0 40px #3a7bd5;    /* Brilho externo expansivo (neon) */
+    transition: all 0.5s ease;      /* Faz o brilho aparecer suavemente, não de uma vez */
+}
+.controles {
+    display: flex;       /* Coloca input e botão lado a lado */
+    width: 350px;        /* Mesma largura do mural */
+    gap: 10px;           /* Espaço entre eles */
+    margin-top: 10px;    /* Não deixa colado no mural */
+}
+
+#campo-texto {
+    flex: 3;             /* Ocupa mais espaço */
+    padding: 8px;
+    border-radius: 5px;
+    border: none;
+}
+
+#botao-enviar {
+    /* MUDANÇA ESSENCIAL: Tamanho fixo e elegante */
+    flex: 0 0 80px;      /* Não cresce, não encolhe, tamanho fixo de 80px */
+    width: 80px;        /* Garante que a largura seja sempre 80px */
+    
+    /* Outros ajustes visuais importantes */
+    padding: 2px;       /* Um pouco mais de espaço interno vertical */
+    height: 30px;       /* Uma altura fixa para alinhar com o input */
+    background-color: #272eae;
+    color: white;
+    border: none;
+    border-radius: 5px;  /* Bordinhas um pouco mais arredondadas */
+    cursor: pointer;
+    font-weight: bold;
+    font-size: 14px;     /* Letra levemente menor para caber bem */
+    transition: all 0.3s ease; /* Efeito suave ao passar o mouse */
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
